@@ -1,6 +1,6 @@
 🧾 Relatório Técnico – Cadastro de Pessoas do IFTO
 
-Aluno: [Seu nome]
+Aluno: Gabriel Aquino Carvalho Rodrigues
 Disciplina: Algoritmos e Programação Orientada a Objetos
 Instituição: IFTO
 
